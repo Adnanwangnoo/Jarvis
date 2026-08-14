@@ -1,0 +1,6 @@
+speechrecognition
+pyaudio
+pywin32
+google-genai
+python-dotenv
+requests
